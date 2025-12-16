@@ -1,0 +1,250 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  background: linear-gradient(180deg, rgb(1, 1, 50), #01013c);
+  display: flex;
+  align-items: center;
+  height: 70px;
+  background-color: rgb(1, 1, 50);
+}
+.left {
+  width: 300px;
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+}
+.logo {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 42px;
+  color: rgb(62, 211, 62);
+  padding: 5px 25px;
+}
+.middle {
+  flex: 1;
+  max-width: 880px;
+}
+.nav-bar {
+  display: flex;
+  align-items: center;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 100px;
+  padding: 20px 10px;
+}
+.nav-links li a {
+  color: white;
+  text-wrap: nowrap;
+  text-decoration: none;
+  font-size: 18.5px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav-links li a:hover {
+  color: #9fed56;
+}
+
+.right {
+  margin-right: 10px;
+  width: 450px;
+  display: flex;
+  gap: 20px;
+  justify-content: right;
+  align-items: center;
+}
+.login-btn {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background-color: rgb(62, 211, 62);
+  width: 90px;
+  height: 45px;
+  font-size: 16px;
+  font-weight: 550;
+  color: white;
+  border-radius: 5px;
+}
+.user-icon {
+  padding: 0px 8px;
+}
+.list-icon {
+  padding: 0px 8px;
+}
+.icon {
+  padding: 10px 8px;
+}
+.brw-btn{
+  text-decoration: none ;
+  padding: 5px 5px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  background: linear-gradient(135deg, #ff8a00, #f0ae57);
+  width: 155px;
+  height: 45px;
+  font-size: 16px;
+  font-weight: 550;
+  color: rgb(243, 241, 241);
+  border-radius: 5px;
+}
+.report-btn{
+  text-decoration: none;
+  padding: 5px 5px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  background: linear-gradient(135deg, #ff8a00, #f0ae57);
+  width: 145px;
+  height: 45px;
+  font-size: 16px;
+  font-weight: 550;
+  color: rgb(238, 238, 238);
+  border-radius: 5px;
+  text-decoration: none;
+}
+body {
+    background: linear-gradient(180deg, #020117, #010115);
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  margin-top: 100px;
+  display: flex;
+  gap: 10px;
+  background: #ed973a;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.search-bar select,
+.search-bar input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  width: 70%;
+}
+
+.search-bar button {
+  background: #fff;
+  color: #e0444f;
+  border: none;
+  width: 150px;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+/* TOP CATEGORIES */
+.top-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.top-categories span {
+  color: #ebe8e8;
+  cursor: pointer;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.sidebar h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  font-size: 18px;
+  padding: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  color: #e88d0d;
+  cursor: pointer;
+}
+
+/* LISTINGS */
+.listings {
+  flex: 1;
+}
+
+.listing-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.listing-header select{
+  width: 150px;
+  height: 30px;
+  border-radius: 5px;
+  font-size: 15px;
+  padding: 5px 10px;
+}
+
+.tabs span {
+  margin-right: 15px;
+  cursor: pointer;
+  color: #ddd;
+}
+
+.tabs .active {
+  color: #5bf31a;
+  font-weight: bold;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  text-align: center;
+}
+
+.card .img {
+  font-size: 50px;
+  margin-bottom: 10px;
+}

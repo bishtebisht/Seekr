@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seekr</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="left">
+        <p class="logo">Seekr</p>
+      </div>
+      <div class="middle">
+        <nav class="nav-bar">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listing.html">Report Lost</a></li>
+            <li><a href="listing.html">Report Found</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="right">
+        <a href="login.html" class="login-btn">
+          <i class="user-icon fa-solid fa-user"></i>
+          Login
+        </a>
+        <a href="browse.html" class="brw-btn">
+          <i class="search-icon fa-solid fa-magnifying-glass"></i>
+          Browse Items
+        </a>
+        <a href="listing.html" class="report-btn">
+          <i class="fa-solid fa-plus"></i>
+          Report Items
+        </a>
+      </div>
+    </div>
+    <div class="main-container">
+      <div class="bg"></div>
+      <div class="cover">
+        <div class="search-wrapper">
+          <div class="search-box">
+            <div class="input-group">
+              <i class="icon fa-solid fa-angles-right"></i>
+              <input type="text" placeholder="What?" />
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="input-group">
+              <!-- <span class="icon">📍</span> -->
+              <i class="icon fa-solid fa-location-dot"></i>
+              <input type="text" placeholder="Where?" />
+            </div>
+
+            <button class="search-btn">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              Find
+            </button>
+          </div>
+        </div>
+
+        <section class="how-it-works">
+          <h2>How It Works</h2>
+          <p class="subtitle">
+            Three simple steps to find or report an item on campus.
+          </p>
+
+          <div class="steps">
+            <div class="step">
+              <div class="circle">1</div>
+              <h3>Sign Up</h3>
+              <p>
+                Create an account with your college email to join your campus
+                community.
+              </p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="line"></div>
+
+            <div class="step">
+              <div class="circle">2</div>
+              <h3>Report or Browse</h3>
+              <p>
+                Post a lost item or browse through found items reported by
+                others.
+              </p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="line"></div>
+
+            <div class="step">
+              <div class="circle">3</div>
+              <h3>Connect</h3>
+              <p>
+                Get in touch with the finder/owner and retrieve your belongings.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <div class="campus-container">
+          <div class="left-panel">
+            <h2>Choose a campus area</h2>
+
+            <div class="area-list">
+              <div class="column">
+                <span class="area">Aryabhatta Block</span>
+                <span class="area">Kalpana Chawla Block</span>
+                <span class="area">Bhabha Block </span>
+                <span class="area">Ramanujan Block </span>
+                <span class="area">Business Block</span>
+                <span class="area">Vishwakarma Block</span>
+              </div>
+              <div class="column">
+                <span class="area">Cafeteria(GF)</span>
+                <span class="area">Cafeteria(1st)</span>
+                <span class="area">Amphitheatre</span>
+                <span class="area">Library</span>
+                <span class="area">Auditorium</span>
+                <span class="area">Temple</span>
+              </div>
+              <div class="column">
+                <span class="area">Juice corner</span>
+                <span class="area">Ground</span>
+                <span class="area">Parking</span>
+                <span class="area">Blackstone</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="right-panel">
+            <img src="Frame 9.png" class="map">
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

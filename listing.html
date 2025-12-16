@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Report an Item</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="left">
+        <p class="logo">Seekr</p>
+      </div>
+      <div class="middle">
+        <nav class="nav-bar">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listing.html">Report Lost</a></li>
+            <li><a href="listing.html">Report Found</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="right">
+        <a href="login.html" class="login-btn">
+          <i class="user-icon fa-solid fa-user"></i>
+          Login
+        </a>
+        <a href="browse.html" class="brw-btn">
+          <i class="search-icon fa-solid fa-magnifying-glass"></i>
+          Browse Items
+        </a>
+        <a href="listing.html" class="report-btn">
+          <i class="fa-solid fa-plus"></i>
+          Report Items
+        </a>
+      </div>
+    </div>
+    <div class="report-wrapper">
+      <div class="report-card">
+        <h2>Report an Item</h2>
+        <p class="subtitle">
+          Help reunite lost items with their owners by filling out this form.
+        </p>
+
+        <!-- What happened -->
+        <label class="section-label">What happened?</label>
+        <div class="toggle-group">
+          <button class="toggle" aria-pressed="true">
+            😟 I Lost Something
+          </button>
+          <button class="toggle" aria-pressed="false">
+            🎉 I Found Something
+          </button>
+        </div>
+
+        <!-- Category -->
+        <label class="section-label">Category</label>
+        <div class="category-grid">
+          <div class="category" aria-pressed="true"> <i class="fa-solid fa-laptop"></i> <br> Electronics</div>
+          <div class="category" aria-pressed="false"> <i class="fa-solid fa-book"></i> <br> Books & Notes</div>
+          <div class="category" aria-pressed="false"> <i class="fa-solid fa-gem"></i> <br> Accessories</div>
+          <div class="category" aria-pressed="false"> <i class="fa-solid fa-shirt"></i> <br> Clothing</div>
+          <div class="category" aria-pressed="false"> <i class="fa-regular fa-id-card"></i> <br> ID Cards</div>
+          <div class="category" aria-pressed="false"> <i class="fa-solid fa-key"></i> <br> Keys</div>
+          <div class="category" aria-pressed="false"> <i class="fa-solid fa-briefcase"></i> <br> Bags</div>
+          <div class="category" aria-pressed="false"> <i class="fa-solid fa-coins"></i> <br> Other</div>
+        </div>
+
+        <!-- Inputs -->
+        <label class="section-label">Item Title</label>
+        <input type="text" placeholder="e.g. Blue MacBook Charger" />
+
+        <label class="section-label">Description</label>
+        <textarea
+          placeholder="Provide details that would help identify the item."
+        ></textarea>
+
+        <div class="row">
+          <input type="text" placeholder="📍 Where was it lost/found?" />
+          <input type="date" />
+        </div>
+        
+        <label class="section-label">Phone Number</label>
+        <input type="tel" placeholder="+1 (555) 000-0000" />
+
+        <label class="section-label">Image URL (optional)</label>
+        <input type="url" placeholder="https://example.com/image.jpg" />
+
+
+        <button class="submit-btn">✔ Post Lost Item</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
